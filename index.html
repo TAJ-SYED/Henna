@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eid Mubarak Henna</title>
+<link href="https://fonts.googleapis.com/css2?family=Gideon+Roman&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="Moon.ico">
+<style>
+body{margin:0;font-family:'Gideon Roman',serif;background:#adffbf;color:#1b3a2f}
+header{padding:40px;text-align:center}
+h1{font-size:48px;margin:0}
+.tag{margin-top:10px;font-size:20px}
+.carousel{width:80%;max-width:900px;margin:40px auto;position:relative;overflow:hidden;border-radius:20px}
+.slides{display:flex;transition:transform .5s ease}
+.slide{min-width:100%}
+.slide img{width:100%;display:block}
+.controls{position:absolute;top:50%;width:100%;display:flex;justify-content:space-between;transform:translateY(-50%)}
+button.arrow{background:rgba(0,0,0,.4);border:none;color:white;font-size:24px;padding:10px 15px;cursor:pointer}
+.cta{text-align:center;margin:40px}
+.cta a{background:#1b3a2f;color:white;padding:15px 30px;border-radius:12px;text-decoration:none;font-size:20px}
+.about{max-width:900px;margin:80px auto;padding:30px;background:rgba(255,255,255,.4);border-radius:20px}
+footer{text-align:center;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Henna Registration</h1>
+<div class="tag">Beautiful Henna Designs for Your Special Celebrations</div>
+</header>
+
+<div class="carousel">
+<div class="slides" id="slides">
+<div class="slide"><img src="1.png"></div>
+<div class="slide"><img src="2.png"></div>
+<div class="slide"><img src="1.png"></div>
+<div class="slide"><img src="2.png"></div>
+</div>
+<div class="controls">
+<button class="arrow" onclick="prev()">❮</button>
+<button class="arrow" onclick="next()">❯</button>
+</div>
+</div>
+
+<div class="cta">
+<a href="https://forms.gle/Am64A7XyPqcZgE5W9" target="_blank">Book Appointment Today</a>
+</div>
+
+<div class="about">
+<h2>About Me</h2>
+<p>
+Write Mama's henna experiences here.
+</p>
+</div>
+
+<footer>
+Eid Mubarak • Henna by Mehnaaz Syed
+</footer>
+
+<script>
+let index=0
+const slides=document.getElementById('slides')
+function show(){slides.style.transform=`translateX(-${index*100}%)`}
+function next(){index=(index+1)%4;show()}
+function prev(){index=(index-1+4)%4;show()}
+setInterval(next,4000)
+</script>
+
+</body>
+</html>
